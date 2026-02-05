@@ -1,7 +1,4 @@
-# Deliverables
-1. Repo link
-2. README updates:
-   - how to run locally
+# How to run locally
 ## Run Service A
 ```bash
 cd service-a
